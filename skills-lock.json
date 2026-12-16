@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "landing-page-copywriter": {
+      "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+      "computedHash": "0b1d5dbb0f6829822b60421ad0f825e859002cc3b272a3c54eff24a5b88ca971",
+      "skillPath": "landing-page-copywriter/SKILL.md",
+      "source": "OneWave-AI/claude-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
